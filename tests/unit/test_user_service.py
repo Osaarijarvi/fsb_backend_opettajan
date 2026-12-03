@@ -5,10 +5,9 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from custom_exceptions.conflict_exception import ConflictException
+from custom_exceptions.unauthorized_exception import UnauthorizedException
 from db import Base
 from services.user_service import UserService
-
-from custom_exceptions.unauthorized_exception import UnauthorizedException
 
 
 class UserServiceTests(unittest.TestCase):
